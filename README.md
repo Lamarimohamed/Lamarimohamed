@@ -1,23 +1,70 @@
-# 👋 Hi, I’m Lamari Mohamed
- ![Coding GIF](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+  <img src="assets/signature-light.svg" width="100%" alt="Mohamed Lamari — Network and Distributed Systems Engineer, Swiss Topology header">
+</picture>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=lamarimohamed&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=lamarimohamed&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=lamarimohamed&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+# Distributed systems and live web storefronts.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=lamarimohamed&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+Network & Distributed Systems Engineer building state-synchronization architectures and production web storefronts in TypeScript and React. Open to engineering roles and client builds.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p>
+  <a href="https://lamarimohamed91.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="36" alt="Portfolio"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/mohamed-lamari-33737a302/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
+  <a href="https://behance.net/LamariMohamed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-behance-dark.svg"><img src="assets/btn-behance-light.svg" height="36" alt="Behance"></picture></a>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=lamarimohamed&limit=5&theme=radical&combine_all_yearly_contributions=true)
+## Featured System
 
----
-[![](https://visitcount.itsvg.in/api?id=lamarimohamed&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="https://github.com/Lamarimohamed/SyncDeskFrontendDevelopment">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-syncdesk-dark.svg">
+    <img src="assets/project-syncdesk-light.svg" width="100%" alt="SyncDesk architecture: Replica A and Replica B running HLC, LWW-Register, OR-Set, and PN-Counter over versioned state-sync messages inside a deterministic virtual-time simulator compared against an authoritative LWW baseline">
+  </picture>
+</a>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**SyncDesk** pairs a React/Vite TypeScript application with an isolated state-based CRDT synchronization engine and deterministic virtual-time replica simulator. I built the Hybrid Logical Clock, LWW-Register, Observed-Remove Set, PN-Counter, versioned sync messaging (deduplication, acknowledgements, retries), and an authoritative client-server LWW baseline to run reproducible correctness experiments.
+
+[Code](https://github.com/Lamarimohamed/SyncDeskFrontendDevelopment)
+
+## Shipped Web Storefronts
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://maisonnb.netlify.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-maisonnb-dark.svg">
+          <img src="assets/project-maisonnb-light.svg" width="100%" alt="Maison-NB live storefront screenshot">
+        </picture>
+      </a>
+      <br><br>
+      <strong>Maison-NB</strong> — Women's fashion storefront with bilingual catalog browsing and Supabase backend.<br>
+      <a href="https://maisonnb.netlify.app">Live</a> · <a href="https://github.com/Lamarimohamed/Maison-NB">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alyria-luxury-store.lm-ap.workers.dev/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-alyria-dark.svg">
+          <img src="assets/project-alyria-light.svg" width="100%" alt="ALYRIA luxury footwear storefront edge architecture">
+        </picture>
+      </a>
+      <br><br>
+      <strong>ALYRIA</strong> — Luxury women's footwear storefront built with React, Vite, and TypeScript, deployed on Cloudflare Workers.<br>
+      <a href="https://alyria-luxury-store.lm-ap.workers.dev/">Live</a> · <a href="https://github.com/Lamarimohamed/alyria-luxury-store">Code</a>
+    </td>
+  </tr>
+</table>
+
+- **Yunique** — Streetwear brand e-commerce storefront built with React, Vite, Framer Motion, and Supabase. [Live](https://yuniquee.com) · [Code](https://github.com/Lamarimohamed/Yunique)
+- **Design Electronics Lab Catalog** — Industrial electronics and lighting catalog backed by Supabase and PostgreSQL on Cloudflare Workers. [Live](https://electroniccatalog.lm-ap.workers.dev/) · [Code](https://github.com/Lamarimohamed/DesignElectronicsLabCatalog)
+
+## Stack
+
+TypeScript · React · Vite · Tailwind CSS · Cloudflare Workers · Supabase · PostgreSQL · Vitest · Docker · C
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="Mohamed Lamari — Profile footer">
+</picture>
