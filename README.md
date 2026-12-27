@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Mohamed Lamari — Network and Distributed Systems Engineer, Swiss Topology header">
+  <img src="assets/signature-light.svg" width="100%" alt="Mohamed Lamari — Network and Distributed Systems Engineer, Prism Wave header">
 </picture>
 
 # Distributed systems and live web storefronts.
